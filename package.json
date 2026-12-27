@@ -1,6 +1,6 @@
 {
   "name": "pokedata",
-  "version": "0.1.1826",
+  "version": "0.1.1827",
   "description": "Pokemon TCG data collection suite",
   "main": "index.js",
   "type": "module",
